@@ -1,7 +1,7 @@
 {
   "basics": {
     "name": "Anirban Chowdhary",
-    "label": "PhD Student, School of Astrophysics, Presidency University",
+    "label": "PhD Candidate, School of Astrophysics, Presidency University",
     "email": "anirbanchowdhary1@gmail.com",
     "location": {
       "address": "School of Astrophysics, Presidency University, 86/1 College Street",
@@ -17,12 +17,12 @@
         "url": "https://orcid.org/0009-0004-1967-0474"
       }
     ],
-    "summary": "I work at the interface of cosmology and galaxy evolution, using cosmological hydrodynamical simulations to study the connection between active galactic nuclei (AGN), their host galaxies and their dark matter halos. I model this co-evolution with halo occupation distributions and conditional luminosity functions, and I am interested in statistics beyond the two-point function, such as k-nearest-neighbour distributions."
+    "summary": "My research interest is at the interface of cosmology and galaxy evolution. I use cosmological hydrodynamical simulations to study the connection between active galactic nuclei (AGN), their host galaxies and their dark matter halos. My current focus is on understanding the AGN–halo connection, particularly how AGN occupy halos as a function of luminosity, redshift, black hole mass and feedback. I model this co-evolution with halo occupation distributions and conditional luminosity functions. I am also interested in statistics beyond the two-point function, such as k-nearest-neighbour distributions, and in using them to build feedback-sensitive models of AGN clustering for ongoing and upcoming galaxy surveys."
   },
   "work": [
     {
       "name": "Presidency University, Kolkata",
-      "position": "PhD Student, School of Astrophysics",
+      "position": "PhD Candidate, School of Astrophysics",
       "startDate": "2022",
       "summary": "Advisor: Dr. Suchetana Chatterjee. Tentative thesis: Large Scale Structures in the High Redshift Universe. PhD expected June 2027.",
       "highlights": [
@@ -36,7 +36,8 @@
       "position": "Research Mentor",
       "startDate": "2022",
       "highlights": [
-        "Siddharth Dutta (2024–present): mock AGN catalogues from IllustrisTNG, comparing FSPS and CIGALE spectral energy distribution models (Dutta et al., in preparation).",
+        "Suchetana Ghosh (2026–present): characterizing signatures of assembly bias in clustering measurements from hydrodynamic simulations.",
+        "Siddharth Dutta (2024–present): mock AGN catalogues from IllustrisTNG, comparing FSPS and CIGALE spectral energy distribution models (Dutta et al., in preparation). Guiding the student through the simulation data, sample selection and the design of the comparison.",
         "Dweepsa Das (2022–2023): student research project, leading to co-authorship on the AGN conditional luminosity function paper (Chowdhary, Chatterjee & Das, submitted to MNRAS)."
       ]
     }
@@ -78,7 +79,7 @@
     },
     {
       "name": "Extracting Host Dark Matter Halos of Quasars at Intermediate Redshifts: A Combined Clustering and Luminosity Function Based Approach",
-      "publisher": "Chowdhary, Chatterjee & Das, submitted to MNRAS",
+      "publisher": "Chowdhary, Chatterjee & Das, MNRAS, under review (available on request)",
       "releaseDate": "2026"
     },
     {
@@ -115,6 +116,11 @@
   ],
   "volunteer": [
     {
+      "organization": "ASI Public Outreach and Education Committee, ASI 2026",
+      "position": "Volunteer, documenting talks and posters on video",
+      "startDate": "2026-05"
+    },
+    {
       "organization": "Young Astronomers' Meet 2025, TIFR Mumbai",
       "position": "Public outreach quiz",
       "startDate": "2025-03"
@@ -132,9 +138,25 @@
   ],
   "awards": [
     {
-      "title": "Junior Research Fellowship, UGC-NET",
+      "title": "Junior Research Fellowship (JRF)",
       "date": "2022",
-      "awarder": "University Grants Commission, India"
+      "awarder": "Joint CSIR–UGC National Eligibility Test (NET)",
+      "summary": "June 2021 session (result declared 24 March 2022); All India Rank 84."
+    },
+    {
+      "title": "Graduate Aptitude Test in Engineering (GATE)",
+      "date": "2020",
+      "summary": "All India Rank 619 out of ~13,000 candidates."
+    },
+    {
+      "title": "Joint Admission Test for M.Sc. (JAM)",
+      "date": "2018",
+      "summary": "All India Rank 1115 out of ~14,000 candidates."
+    },
+    {
+      "title": "Joint Entrance Screening Test (JEST)",
+      "date": "2018",
+      "summary": "All India Rank 89 out of ~10,000 candidates, for admission to Integrated Ph.D. programmes (February 2018)."
     }
   ],
   "skills": [
@@ -148,7 +170,7 @@
     },
     {
       "name": "Software",
-      "keywords": ["Corrfunc (expert)", "Halotools (expert)", "FSPS", "CIGALE", "yt"]
+      "keywords": ["Corrfunc (proficient)", "Halotools (proficient)", "FSPS", "CIGALE", "yt"]
     },
     {
       "name": "Methods",
