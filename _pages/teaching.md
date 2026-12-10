@@ -2,7 +2,7 @@
 layout: page
 permalink: /teaching/
 title: mentoring & outreach
-description: Mentoring and outreach.
+description: Student mentoring and science outreach by Anirban Chowdhary.
 nav: true
 nav_order: 6
 ---

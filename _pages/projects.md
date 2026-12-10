@@ -2,7 +2,7 @@
 layout: page
 title: projects
 permalink: /projects/
-description: Research projects.
+description: Research projects on quasars, active galactic nuclei and dark matter halos.
 nav: true
 nav_order: 3
 display_categories: [work, fun]

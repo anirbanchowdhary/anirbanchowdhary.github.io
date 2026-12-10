@@ -1,0 +1,44 @@
+{% comment %}
+  Schema.org ProfilePage + Person markup for the homepage, so search engines
+  can identify who this site is about. Keep it in sync with _config.yml and the CV.
+{% endcomment %}
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    "url": "{{ site.url }}{{ site.baseurl }}/",
+    "mainEntity": {
+      "@type": "Person",
+      "@id": "{{ site.url }}{{ site.baseurl }}/#person",
+      "name": "{{ site.first_name }} {{ site.last_name }}",
+      "givenName": "{{ site.first_name }}",
+      "familyName": "{{ site.last_name }}",
+      "url": "{{ site.url }}{{ site.baseurl }}/",
+      "image": "{{ site.url }}{{ site.baseurl }}/assets/img/prof_pic.jpg",
+      "jobTitle": "PhD Candidate in Astrophysics",
+      "description": "{{ site.description | strip | escape }}",
+      "affiliation": {
+        "@type": "CollegeOrUniversity",
+        "name": "Presidency University, Kolkata",
+        "url": "https://presiuniv.ac.in/web/"
+      },
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "Presidency University, Kolkata",
+        "url": "https://presiuniv.ac.in/web/"
+      },
+      "knowsAbout": [
+        "Astrophysics",
+        "Cosmology",
+        "Quasars",
+        "Active galactic nuclei",
+        "Dark matter halos",
+        "Large-scale structure",
+        "Halo occupation distribution",
+        "Conditional luminosity function",
+        "Cosmological hydrodynamical simulations"
+      ],
+      "sameAs": ["https://orcid.org/{{ site.data.socials.orcid_id }}"]
+    }
+  }
+</script>

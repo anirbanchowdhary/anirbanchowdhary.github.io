@@ -2,7 +2,7 @@
 layout: page
 permalink: /publications/
 title: publications
-description: Refereed papers, submitted work, and talks and posters.
+description: Papers, talks and posters by Anirban Chowdhary on quasars, AGN and dark matter halos.
 nav: true
 nav_order: 2
 ---
