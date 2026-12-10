@@ -2,7 +2,7 @@
 layout: page
 title: Halo Occupation of Quasars
 description: How quasars populate dark matter halos in IllustrisTNG and SIMBA
-img: assets/img/research/hod_poster.jpg
+img: assets/img/research/hod_thumb.jpg
 importance: 1
 ---
 
