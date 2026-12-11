@@ -19,7 +19,7 @@ I model the AGN conditional luminosity function (CLF), which describes how AGN l
 
 I developed a joint MCMC framework that fits the luminosity function and the two-point correlation function together to recover the host halos of quasars.
 
-**Paper:** Chowdhary, Chatterjee & Das (2026), _Extracting Host Dark Matter Halos of Quasars at Intermediate Redshifts: A Combined Clustering and Luminosity Function Based Approach_, submitted to MNRAS.
+**Paper:** Chowdhary, Chatterjee & Das (2026), _Extracting Host Dark Matter Halos of Quasars at Intermediate Redshifts: A Combined Clustering and Luminosity Function Based Approach_, accepted in MNRAS ([arXiv:2612.15322](https://arxiv.org/abs/2612.15322)).
 
 **Presented at:** Cosmic Connections Second Edition: AI/ML Across Cosmic Scales (IMSc Chennai, September 2026).
 

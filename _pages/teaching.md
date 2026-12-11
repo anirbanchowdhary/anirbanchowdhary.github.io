@@ -11,7 +11,7 @@ nav_order: 6
 
 - **2026–present:** Suchetana Ghosh: characterizing signatures of assembly bias in clustering measurements from hydrodynamic simulations.
 - **2024–present:** Siddharth Dutta: mock AGN catalogues from IllustrisTNG, comparing FSPS and CIGALE spectral energy distribution models (Dutta et al., in preparation). Guiding the student through the simulation data, sample selection and the design of the comparison.
-- **2022–2023:** Dweepsa Das: student research project, leading to co-authorship on the AGN conditional luminosity function paper (Chowdhary, Chatterjee & Das, submitted to MNRAS).
+- **2022–2023:** Dweepsa Das: student research project, leading to co-authorship on the AGN conditional luminosity function paper (Chowdhary, Chatterjee & Das 2026, accepted in MNRAS).
 
 ### Public outreach
 
