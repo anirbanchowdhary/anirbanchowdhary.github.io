@@ -21,14 +21,6 @@ nav_order: 2
 
 </div>
 
-## submitted
-
-<div class="publications">
-
-{% bibliography --query @unpublished %}
-
-</div>
-
 ## in preparation
 
 - Dutta, S. et al. (incl. Chowdhary, A.), _Mock AGN catalogues from IllustrisTNG: a comparison of FSPS and CIGALE spectral energy distributions_, in preparation (student project mentored by A. Chowdhary).
