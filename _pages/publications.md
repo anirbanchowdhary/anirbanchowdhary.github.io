@@ -24,6 +24,7 @@ nav_order: 2
 ## in preparation
 
 - Dutta, S. et al. (incl. Chowdhary, A.), _Mock AGN catalogues from IllustrisTNG: a comparison of FSPS and CIGALE spectral energy distributions_, in preparation (student project mentored by A. Chowdhary).
+- Adhikari, S. et al. (incl. Chowdhary, A.), _Baryonic feedback in simulations: constraints from kinetic Sunyaev–Zeldovich signals_, in preparation.
 
 ## talks & posters
 
